@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پورتفولیو عکاسی | مینا رضایی</title>
+  <style>
+    :root { --bg:#0d0d0d; --fg:#eee; --accent:#fff; }
+    body { font-family: system-ui, Vazirmatn, sans-serif; background:var(--bg); color:var(--fg); margin:0; }
+    header { height:70vh; display:flex; align-items:center; justify-content:center; flex-direction:column; background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)), url('https://picsum.photos/1600/900?grayscale') center/cover; }
+    h1 { font-size:3rem; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; padding:2rem; }
+    .gallery div { background:#111; height:250px; display:flex; align-items:end; padding:1rem; }
+    .cta { display:block; text-align:center; margin:2rem; padding:1rem 2rem; background:#fff; color:#000; text-decoration:none; width:fit-content; margin-inline:auto; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مینا رضایی</h1>
+    <p>عکاس معماری و پرتره — تهران</p>
+  </header>
+  <section class="gallery">
+    <div>پروژه ۱ — برج میلاد</div>
+    <div>پروژه ۲ — کویر بیابان</div>
+    <div>پروژه ۳ — خانه سنتی</div>
+    <div>پروژه ۴ — فضای کاری</div>
+  </section>
+  <a href="#contact" class="cta">رزرو جلسه عکاسی</a>
+  <section id="contact" style="padding:2rem; text-align:center;">
+    <h2>تماس</h2>
+    <p>mina.rezaei@example.com | ۰۹۱۲۳۴۵۶۷۸۹</p>
+  </section>
+  <footer style="text-align:center; padding:1rem; color:#666;">One-Page Studio | ۱۶ آذر ۱۴۰۵</footer>
+</body>
+</html>
